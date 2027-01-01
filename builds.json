@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "channels": {
+    "beta": [
+      {
+        "version": "11.21-staging-bo7-r8",
+        "date": "2026-12-30",
+        "url": "https://github.com/FlamingScar/KronosBO7-Wine/releases/download/rev8-FSR4/kronos-bo7-wine-rev8FSR4.tar.gz",
+        "sha256": "8b67b6ce5967104d2cac66ac5ac8c34c5e06faab16e6517dd76a96b9d5861442",
+        "notes": "community build rev 8 (bundle; its opt-in FSR set is not installed by the launcher)"
+      },
+      {
+        "version": "11.21-staging-bo7-r7",
+        "date": "2026-12-27",
+        "url": "https://github.com/FlamingScar/KronosBO7-Wine/releases/download/rev7/Kronos-BO7-Wine-Rev7.zip",
+        "sha256": "55621de10d727b8bda415a203d5364338b050f24e84a228cfe4e824cd7ed9731",
+        "notes": "community build rev 7 (bundle)"
+      },
+      {
+        "version": "11.21-staging-bo7-r6",
+        "date": "2026-12-07",
+        "url": "https://github.com/FlamingScar/KronosBO7-Wine/releases/download/release/Kronos_BO7_Wine.zip",
+        "sha256": "59ab0c047100626e19419402bf0c0f2d5604c7e668366045293f0a9a8fb8caa7",
+        "notes": "public community build r6 (bundle)"
+      }
+    ]
+  }
+}

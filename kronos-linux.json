@@ -1,0 +1,28 @@
+{
+  "builtin": true,
+  "env": {},
+  "files": [
+    {
+      "path": "Randgrid.sys",
+      "source": "core"
+    }
+  ],
+  "format": 1,
+  "id": "wine-driver",
+  "name": "Wine (real driver, default)",
+  "notes": "The public community Wine build with its bundled renderer (prefix-requirements.md).",
+  "play_steps": [
+    {
+      "driver_file": "Randgrid.sys",
+      "name": "lumen_randgrid_sat",
+      "op": "service"
+    }
+  ],
+  "prefix_recipe": "wine-bundle",
+  "signature": "6d882511e29c5795250e80d18dc6da45efd2a0d1373839019985b45e92b15ff05caef2e21fb5353610dfee780de512f0835d8386798ae509a92cd2e045981748",
+  "wine": {
+    "build_channel": "beta",
+    "pinned": "11.21-staging-bo7-r6",
+    "use_existing_fallback": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "manifest_url": "https://iw3x.com/kronos/manifest.txt",
+  "catalog_url": "https://raw.githubusercontent.com/Divity/kronos-data/main/index.json",
+  "friends_base": "https://iw3x.com/kronos-friends",
+  "builtin_launch_config_url": "https://raw.githubusercontent.com/kronos4linux/launcher/main/kronos-linux.json",
+  "builds_index_url": "https://raw.githubusercontent.com/kronos4linux/launcher/main/builds.json",
+  "self_update_channel": "https://raw.githubusercontent.com/kronos4linux/launcher/main/channel.json"
+}
